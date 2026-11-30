@@ -1,5 +1,9 @@
 # 1 - Layout-Codifique: Replicação de Layout Web 🎨
 
+<p align="center">
+  <img src="./img/background-hero.jpg" alt="Preview do layout Codifique" width="700" />
+</p>
+
 > Atividade Prática de Design Web & Fundamentos Front-End
 > **Curso:** Bacharelado em Engenharia da Computação — Centro Universitário UniFatecie
 > **Autor:** Wallax Figueiredo ([LinkedIn](https://www.linkedin.com/in/wallax-figueiredo-41116b285/))
