@@ -1,0 +1,315 @@
+/* Variáveis e Configurações Globais */
+:root {
+    --color-text-light: #f7f7f7;
+    --color-text-dark: #1a1a1a;
+    --color-primary: #0466c8;
+    --color-accent: #2c89e7;
+    
+    --bg-body: #010b0c;
+    --bg-input: #232828;
+    --bg-gradient: linear-gradient(to bottom, #021f22, #010b0c); /* Ajustado para simular o visual original */
+    
+    --font-primary: 'Inter', sans-serif;
+    
+    --spacing-sm: 10px;
+    --spacing-md: 20px;
+    --spacing-lg: 40px;
+    --spacing-xl: 60px;
+}
+
+/* Reset Moderno */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--bg-body);
+    color: var(--color-text-light);
+    line-height: 1.6;
+    overflow-x: hidden; /* Evita scroll horizontal indesejado */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+ul {
+    list-style: none; /* Vamos usar o ícone no li::before ou background */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Utilitários */
+.section-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    font-weight: bold;
+}
+
+.section-title span {
+    color: var(--color-accent);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: flex-start; /* Alinha à esquerda conforme design original, mas responsivo */
+    padding: var(--spacing-xl) 5%; /* Padding lateral ao invés de margin fixo */
+    background-image: url('img/background-hero.jpg');
+    background-size: cover; /* Cover é melhor que contain para preencher telas */
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero__content {
+    max-width: 600px; /* Limita a largura do conteúdo para não esticar demais */
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.hero__logo {
+    width: 200px; /* Tamanho razoável para o logo */
+    margin-bottom: var(--spacing-md);
+}
+
+.hero__title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+.hero__title span {
+    color: var(--color-accent);
+}
+
+.hero__subtitle {
+    font-size: 1.25rem;
+    font-weight: 400;
+    max-width: 80%;
+}
+
+.hero__benefits li {
+    background-image: url('img/ellipse-Lista.svg');
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding-left: 25px; /* Espaço para o ícone */
+    margin-bottom: var(--spacing-sm);
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+    border-radius: 5px;
+    color: var(--color-text-light);
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.2s;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.btn:hover {
+    background-color: #0353a3;
+    border-color: #0353a3;
+    transform: translateY(-2px);
+}
+
+/* Technology Section */
+.technologies {
+    padding: var(--spacing-xl) 20px;
+    text-align: center;
+    background-color: var(--bg-body);
+}
+
+.technologies__grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite quebrar linha em telas menores */
+    gap: var(--spacing-xl);
+}
+
+.tech-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    min-width: 120px;
+}
+
+.tech-card img {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+
+.tech-card p {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+/* Testimonials Section */
+.testimonials {
+    background-color: var(--color-text-light); /* Cor clara original */
+    color: var(--color-text-dark);
+    padding: var(--spacing-xl) 5%;
+    text-align: center;
+}
+
+.testimonials .section-title {
+    color: var(--color-text-dark);
+}
+
+.testimonials__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Grid responsivo automático */
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+.testimonial-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+    padding: var(--spacing-md);
+    background-color: #fff; /* Fundo branco para os cards para destacar do fundo cinza claro */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* Sombra suave */
+}
+
+.testimonial-card__text {
+    font-style: italic;
+    margin-bottom: var(--spacing-md);
+}
+
+.testimonial-card__author {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.testimonial-card__author img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-info {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9rem;
+}
+
+/* Footer / Subscription */
+.site-footer {
+    background-color: #021f22; /* Cor sólida aproximada ou gradiente */
+    background: var(--bg-gradient);
+    padding: var(--spacing-xl) 20px;
+    text-align: center;
+    color: var(--color-text-light);
+}
+
+.subscription-form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.form-group input {
+    padding: 12px;
+    background-color: var(--bg-input);
+    border: 2px solid var(--color-primary);
+    border-radius: 4px;
+    color: var(--color-text-light);
+    font-size: 1rem;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--color-accent);
+}
+
+.btn--submit {
+    align-self: center; /* Centraliza o botão no form flex */
+    width: 100%;
+    margin-top: var(--spacing-md);
+}
+
+/* Responsividade Avançada */
+@media (min-width: 1024px) {
+    /* Ajustes específicos para Desktop */
+    .hero {
+        padding-left: 10%; /* Mais espaço à esquerda em telas grandes */
+    }
+}
+
+@media (max-width: 768px) {
+    /* Ajustes para Tablets e Mobile */
+    .hero {
+        background-position: center; /* Centraliza vertical e horizontalmente */
+        justify-content: center; /* Centraliza conteúdo */
+        text-align: center;
+    }
+
+    .hero__content {
+        align-items: center;
+    }
+
+    .hero__benefits {
+        display: inline-block;
+        text-align: left; /* Mantém a lista alinhada à esquerda mesmo centralizada */
+    }
+    
+    .hero__logo {
+        margin: 0 auto var(--spacing-md);
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Mobile Pequeno */
+    .hero__title {
+        font-size: 2rem;
+    }
+
+    .testimonials__grid {
+        grid-template-columns: 1fr; /* Coluna única */
+    }
+    
+    .tech-card {
+        min-width: 45%; /* 2 por linha em mobile */
+    }
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODIFIQUE - Aprenda Programação</title>
+    <meta name="description" content="Torne-se o profissional mais requisitado pelo mercado de tecnologia. Aprenda programação e trabalhe de onde quiser.">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__content">
+                <img class="hero__logo" src="img/logo-Codifique.svg" alt="Logo Codifique" />
+                
+                <h1 class="hero__title">
+                    Torne-se o profissional mais <span>requisitado</span> pelo mercado de tecnologia<span>.</span>
+                </h1>
+
+                <h2 class="hero__subtitle">
+                    Aprenda programação e tenha liberdade para trabalhar onde quiser e para quem quiser.
+                </h2>
+
+                <ul class="hero__benefits">
+                    <li>Trabalhe remotamente</li>
+                    <li>Aplique para vagas no exterior</li>
+                    <li>Seja o profissional mais requisitado do mercado</li>
+                </ul>
+
+                <a href="#inscricao" class="btn btn--primary">Inscreva-se</a>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section class="technologies">
+            <h2 class="section-title">O que você aprenderá durante o curso:</h2>
+
+            <div class="technologies__grid">
+                <div class="tech-card">
+                    <img src="img/logo-HTML5.png" alt="Logotipo HTML5" />
+                    <p>HTML 5</p>
+                </div>
+
+                <div class="tech-card">
+                    <img src="img/logo-CSS3.png" alt="Logotipo CSS3" />
+                    <p>CSS3</p>
+                </div>
+
+                <div class="tech-card">
+                    <img src="img/logo-JavaScript.png" alt="Logotipo JavaScript" />
+                    <p>JavaScript</p>
+                </div>
+
+                <div class="tech-card">
+                    <img src="img/logo-React.png" alt="Logotipo React" />
+                    <p>React</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <h2 class="section-title">
+                <span>Depoimentos</span> dos Alunos
+            </h2>
+
+            <div class="testimonials__grid">
+                <!-- Testimonial 1 -->
+                <article class="testimonial-card">
+                    <p class="testimonial-card__text">
+                        "O curso de programação superou todas as minhas expectativas! A didática dos professores e o material de apoio são excelentes. Consegui aprender e aplicar conceitos complexos de forma prática e rápida. Recomendo a todos que desejam se aprofundar na área de tecnologia."
+                    </p>
+                    <div class="testimonial-card__author">
+                        <img src="img/foto-Aluno-1.png" alt="Foto da Ana Silva">
+                        <div class="author-info">
+                            <strong>Ana Silva</strong>
+                            <span>Analista de Sistemas</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Testimonial 2 -->
+                <article class="testimonial-card">
+                    <p class="testimonial-card__text">
+                        "Este curso mudou a minha carreira. As aulas são bem estruturadas e focadas nas necessidades do mercado. Desde que concluí o curso, me sinto muito mais confiante e preparado para enfrentar os desafios do dia a dia no desenvolvimento web."
+                    </p>
+                    <div class="testimonial-card__author">
+                        <img src="img/foto-Aluno-2.png" alt="Foto de Carlos Souza">
+                        <div class="author-info">
+                            <strong>Carlos Souza</strong>
+                            <span>Desenvolvedor Web</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Testimonial 3 -->
+                <article class="testimonial-card">
+                    <p class="testimonial-card__text">
+                        "Fazer esse curso foi uma das melhores decisões que já tomei. A abordagem prática e os exemplos reais fizeram toda a diferença no meu aprendizado. Agora, me sinto preparada para qualquer desafio na área de engenharia de software."
+                    </p>
+                    <div class="testimonial-card__author">
+                        <img src="img/foto-Aluno-3.png" alt="Foto Mariana Oliveira">
+                        <div class="author-info">
+                            <strong>Mariana Oliveira</strong>
+                            <span>Engenheira de Software</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="inscricao" class="site-footer">
+        <h2 class="section-title"><span>Inscreva-se</span> agora</h2>
+
+        <form action="#" onsubmit="event.preventDefault(); alert('Obrigado! Inscrição simulada com sucesso.');" class="subscription-form">
+            <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Insira seu nome completo" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Insira seu email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+            </div>
+
+            <button type="submit" class="btn btn--submit">Inscreva-se</button>
+        </form>
+    </footer>
+</body>
+
+</html>
